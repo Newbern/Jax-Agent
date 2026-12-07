@@ -1,0 +1,9 @@
+services:
+  jax-agent:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: jax-agent
+    restart: unless-stopped
+    env_file:
+      - .env
